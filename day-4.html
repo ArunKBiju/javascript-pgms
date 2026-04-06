@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        // let num1=Number(prompt  ("Enter first number :"));
+        // let num2=Number(prompt("Enter second number :"));
+        // let sum2=num1+num2;
+        // console.log('sum is :', sum2);
+        // console.log('sum is : '+ sum2);
+        // console.log(`sum is : ${sum2}`); // called as tempelate literals
+
+
+        // TYPE CONVERSION (from 1 data type to another) types - Implicit type conversion and Explicit type conversion
+
+        // 1. Implicit type conversion
+        // "5" + 3 = 53
+        // "5" - 3 = 2 (only + is having concatenation, while using - , it takes the string 5 as a number)
+
+
+
+        // CONDITIONAL STATEMENTS
+
+        // 1. if statement
+        let age = 20;
+        if(age>18){
+            console.log("You can vote.")
+        }
+       
+        // 2. if else statement
+        let age2 = 16;
+        if(age2>18){
+            console.log("You can vote.")
+        }
+        else {
+            console.log("You are not eligible to vote"); 
+        }
+
+        // 3. else if
+
+        let num = 0;
+        if (num>0) {
+            console.log("Number is positive");
+        }
+        else if (num<0) {
+            console.log("Number is negative");
+        }
+        else if (num===0) {
+            console.log("Number is Zero");
+        }
+        else {
+            console.log("Invalid number");
+            
+        }
+
+
+
+        // let temp=Number(prompt("enter temperature"))
+        // if (temp>40) {
+        //     console.log("Too Hot");
+        // }
+        // else if (temp>30 && temp<39) {
+        //     console.log("Warm");
+        // }
+        // else if (temp>20&&temp<29) {
+        //     console.log("Cool");
+        // }
+        // else if (temp<20) {
+        //     console.log("Cold");
+        // }
+        // else {
+        //     console.log("Invalid input");  
+        // }
+
+
+        // let number=Number(prompt("Enter your number: "))
+        // if (number%3===0 && number%5===0) {
+        //     console.log("Number is divisible by both 3 & 5");
+        // }
+        // else if (number%3===0 && number%5!==0) {
+        //     console.log("Number is only divisible by 3");
+        // }
+        // else if (number%5===0 && number%3!==0) {
+        //     console.log("Number is only divisible by 5");
+        // }
+        // else {
+        //     console.log("Number is not divisible by 3 or 5");    
+        // }
+
+
+
+        // let sideA=Number(prompt("Enter the length of side A: "))
+        // let sideB=Number(prompt("Enter the length of side B: "))
+        // let sideC=Number(prompt("Enter the length of side C: "))
+        // if (sideA===sideB && sideA===sideC && sideB===sideC) {
+        //     console.log("This is an equilateral triangle");
+        // }
+        // else if ((sideA===sideB && sideA!==sideC) || (sideA===sideC && sideA!==sideB) ||
+        // (sideB===sideC && sideB!==sideA)) {
+        //     console.log("This is an Isosceles triangle");
+        // }
+        // else if (sideA!==sideB && sideB!==sideC && sideA!==sideC) {
+        //     console.log("This is a scalene triangle");
+        // }
+        // else {
+        //     console.log("Wrong Input");
+        // }
+
+
+
+        // let marks=Number(prompt("Enter your marks"))
+        // if (marks>=90 && marks<=100) {
+        //     console.log("Grade A");
+        // }
+        // else if (marks>=80 && marks<=89) {
+        //     console.log("Grade B");
+        // }
+        // else if (marks>=70 && marks<=79) {
+        //     console.log("Grade C");
+        // }
+        // else if (marks>=60 && marks<=69) {
+        //     console.log("Grade D");
+        // }
+        // else if (marks>=50 && marks<=59) {
+        //     console.log("Passed");
+        // }
+        // else if (marks>=0 && marks <=49) {
+        //     console.log("Failed"); 
+        // }
+        // else {
+        //     console.log("Invalid Number");
+        // }
+
+
+
+        // let A = Number(prompt("Enter the value of A : "))
+        // let B = Number(prompt("Enter the value of B : "))
+        // let C = Number(prompt("Enter the value of C : "))
+        // if (A>B && A>C) {
+        //     console.log("A is greater");
+        // }
+        // else if (B>A && B>C) {
+        //     console.log("B is greater");
+        // }
+        // else if (C>A && C>B) {
+        //     console.log("C is greater");
+        // }
+        // else {
+        //     console.log("Wrong Input");  
+        // }
+
+
+
+
+        let year=Number(prompt("Enter Year : "))
+        if ((year%4===0 && year%100!==0) || ( year%400===0)) {
+            console.log("Leap Year");
+        }
+        else {
+            console.log("Not a leap year");
+        }
+
+
+
+        
+    </script>
+</body>
+</html>

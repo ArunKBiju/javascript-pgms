@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+
+    <script>
+        let books=["Math", "Science", "History", "English"]
+
+        books.push("Computer"); //1
+        console.log(books);
+        
+        books.shift(); //2
+        console.log(books);
+
+        books.unshift("Physics"); //3
+        console.log(books);
+
+        books.pop(); //4
+        console.log(books);
+
+        books.splice(2, 0, "Biology", "Chemistry"); //5
+        console.log(books);
+
+        books.splice(1, 2); //6
+        console.log(books);
+        
+    </script>
+</body>
+</html>

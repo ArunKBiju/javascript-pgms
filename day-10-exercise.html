@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <script>
+        // 1. LEFT ALIGNED TRIANGLE
+        // let n=5;
+        // for (let i=1; i<=n; i++) {
+        //     let row=""
+        //     for (let j=1; j<=n-i; j++) {
+        //         row+=" "
+        //     }
+        //     for (let k=1; k<=i; k++) {
+        //         row+="*"
+        //     }
+        //     console.log(row);
+        // }
+
+        // 2. RIGHT ALIGNED TRIANGLE
+        // let n=5;
+        // for (let i=1; i<=n; i++) {
+        //     let row=""
+        //     for (let j=1; j<=i; j++) {
+        //         row+="*"
+        //     }
+        //     console.log(row);
+        // }
+
+        // 3. REVERSE RIGHT ALIGNED TRIANGLE
+        // let n = 5;
+        // for (let i = n; i >= 1; i--) {
+        //     let row = ""
+        //     for (let j = 1; j <= i; j++) {
+        //         row += "*"
+        //     }
+        //     console.log(row);
+        // }
+
+        // REVERSE LEFT ALIGNED TRIANGLE
+        // let n=5;
+        // for (let i=n; i>=1; i--) {
+        //     let row=""
+        //     for (let j=1; j<=n-i; j++) {
+        //         row+=" "
+        //     }
+        //     for (let k=1; k<=i; k++) {
+        //         row+="*"
+        //     }
+        //     console.log(row);
+        // }
+
+        // 4. NUMBER PYRAMID
+        // let n=5;
+        // for (let i=1; i<=n; i++) {
+        //     let row=""
+        //     for (let j=1; j<=i; j++) {
+        //         row+=j;
+        //     }
+        //     console.log(row);
+        // }
+
+        // 5. REPEATED NUMBER PYRAMID
+        // let n=5;
+        // for (let i=1; i<=n; i++) {
+        //     let row= "";
+        //     for (let j=1; j<=i; j++) {
+        //         row+=i;
+        //     }
+        //     console.log(row);
+        // }
+
+
+        // 6. INCREMENTAL NUMBER PYRAMID
+        // let n = 4;
+        // let a = 1;
+        // for (let i = 1; i <= n; i++) {
+        //     let row = "";
+        //     for (let j = 1; j <= i; j++) {
+        //         row += a + "";
+        //         a++;
+        //     }
+        //     console.log(row);
+        // }
+
+        // 7. STAR PYRAMID
+        // let n = 4;
+        // for (let i = 1; i <= n; i++) {
+        //     let row = "";
+        //     for (let j = 1; j <= n - i; j++) {
+        //         row += " ";
+        //     }
+        //     for (let k = 1; k <= (2 * i - 1); k++) {
+        //         row += "*"
+        //     }
+        //     console.log(row);
+        // }
+
+        // 8. DIAMOND
+        // let n = 5;
+        // for (let i = 1; i <= n; i++) {
+        //     let row = "";
+        //     for (let j = 1; j <= n - i; j++) {
+        //         row += " ";
+        //     }
+        //     for (let k = 1; k <= (2 * i - 1); k++) {
+        //         row += "*"
+        //     }
+        //     console.log(row);
+        // }
+
+        // for (let i = n-1; i >= 1; i--) {
+        //     let row = "";
+        //     for (let j = 1; j <= n - i; j++) {
+        //         row += " ";
+        //     }
+        //     for (let k = 1; k <= (2 * i - 1); k++) {
+        //         row += "*"
+        //     }
+        //     console.log(row);
+        // }
+
+
+        // --------------------- TEST -----------------------
+        // 1. LEFT ALIGNED TRIANGLE
+        // let n=5;
+        // for (let i=1; i<=n; i++) {
+        //     let row=""
+        //     for (let j=1; j<=n-i; j++) {
+        //         row+=" "
+        //     }
+        //     for (let k=1; k<=i; k++) {
+        //         row+="*"
+        //     }
+        //     console.log(row);
+        // }
+
+        // 2. REVERSE LEFT ALIGNED TRIANGLE
+        // let n=5;
+        // for (let i=n; i>=1; i--) {
+        //     let row=""
+        //     for (let j=1; j<=n-i; j++) {
+        //         row+=" "
+        //     }
+        //     for (let k=1; k<=i; k++) {
+        //         row+="*"
+        //     }
+        //     console.log(row);
+        // } 
+
+        // 3. RIGHT ALIGNED TRIANGLE
+        // let n=5;
+        // for (let i=1; i<=n; i++) {
+        //     let row=""
+        //     for (let j=1; j<=i; j++) {
+        //         row+="*"
+        //     }
+        //     console.log(row);
+        // }
+
+        // 4. REVERSE RIGHT ALIGNED TRIANGLE
+        // let n = 5;
+        // for (let i = n; i >= 1; i--) {
+        //     let row = ""
+        //     for (let j = 1; j <= i; j++) {
+        //         row += "*"
+        //     }
+        //     console.log(row);
+        // }
+
+        // 5. NUMBER PYRAMID
+        // let n = 5;
+        // for (let i = 1; i <= n; i++) {
+        //     let row = ""
+        //     for (let j = 1; j <= i; j++) {
+        //         row +=j
+        //     }
+        //     console.log(row);
+        // }
+
+        // 6. REPEATED NUMBER PYRAMID
+        // let n = 5;
+        // for (let i = 1; i <= n; i++) {
+        //     let row = ""
+        //     for (let j = 1; j <= i; j++) {
+        //         row += i
+        //     }
+        //     console.log(row);
+        // }
+
+        // 7. INCREMENTAL NUMBER PYRAMID
+        // let n = 5;
+        // let a = 1;
+        // for (let i = 1; i <= n; i++) {
+        //     let row = ""
+        //     for (let j = 1; j <= i; j++) {
+        //         row += a + " " + ""
+        //         a++;
+        //     }
+        //     console.log(row);
+        // }
+
+        // 8. STAR PYRAMID
+        let n = 4;
+        for (let i = 1; i <= n; i++) {
+            let row = ""
+            for (let j = 1; j <= n - i; j++) {
+                row += " "
+            }
+            for (let k = 1; k <= (2 * i - 1); k++) {
+                row += "*"
+            }
+            console.log(row);
+        }
+
+                for (let i = n-1; i >= 1; i--) {
+            let row = ""
+            for (let j = 1; j <= n - i; j++) {
+                row += " "
+            }
+            for (let k = 1; k <= (2 * i - 1); k++) {
+                row += "*"
+            }
+            console.log(row);
+        }
+
+    </script>
+</body>
+
+</html>

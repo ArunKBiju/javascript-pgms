@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        // LOOPS 
+
+
+        // 1. for loop
+        // for(let i=1; i<=10; i++) {
+        //     console.log(i);
+        // }               // increment 1 to 10
+
+        // for(let i=10; i>=1; i--) {
+        //     console.log(i);  
+        // }               // decrement 10 to 1
+
+        // 2. while loop
+        // let i=5;
+        // while (i>=1) {
+        //     console.log(i);
+        //     i--;
+        // }
+        
+
+        // 3. do while
+        // let i=1;
+        // do {
+        //     console.log(i);
+        //     i++;
+        // }
+        // while(i<=5);
+
+        // diff btwn while and do while - checks condition before in while and checks condition after in do while
+
+        // 4. for of loop
+        let fruits = ["Apple", "Banana", "Mango"]
+        for (let abc of fruits) {
+            console.log(abc);
+        }
+
+        let str = "arun"
+        for (let z of str) {
+            console.log(z);
+        }
+
+
+        // 5. for in loop (same as for of, but used objects)
+        let student = {
+            name:"Arun", 
+            age:20,
+            course:"MERN"
+        };
+
+        for (let key in student) {
+            console.log(key+":"+student[key]);
+        }
+    </script>
+</body>
+</html>

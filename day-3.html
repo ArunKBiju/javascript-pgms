@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+    <script>
+
+        //      CONCATENATION
+        const array1 = [1, 2, 3];
+        const array2 = [4, 5, 6];
+        const combined = array1.concat(array2);
+        console.log(combined);
+        
+        
+        //      SPREAD OPERATOR  (... copies the value of an array or object to another array or object)
+        const numbers1 = [1, 2, 3];
+        const numbers2 = [4, 5, 6];
+        const combinedNumbers = [...numbers1, ...numbers2];
+        console.log(combinedNumbers);
+
+
+        // CHECKS IF VALUE EXISTS IN AN ARRAY
+        const colors = ["red", "green", "blue"];
+        console.log(colors.includes("green"))     // true
+        console.log(colors.includes("yellow"))    // false
+
+
+        //      OPERATORS
+        let a=10;
+        let b=12;
+        let sum=a+b;
+        console.log(sum);
+        
+
+        //       ARITHMETIC OPERATORS +   -    *   /   %   **(eg: 5**3 is equal to 5*5*5 = 125)    ++(increment +1)   --(decrement -1)
+
+
+        //      ASSIGNMENT OPERATOR = , += (x+=5 means x=x+5), -= (x=x-5), ...
+        let x=10;
+        x+=5;
+        console.log(x);
+
+
+        //      COMPARISON OPERATORS  == (EQUAL TO (checks value only like 5=5, even if a string and number is compared, no issues here)) , === (STRICTLY EQUAL (checks for value and also the data type)), != (NOT EQ), !== (STRICTLY NOIT EQ), > , < , >= , <=
+        
+
+        //      LOGICAL OPERATORS   && logical AND , || logical OR, ! (not)
+
+
+        //      TERNARY OPERATOR (same as if else)
+        let marks = 47;
+        let result = (marks >= 40) ? "Pass" : "Fail";
+        console.log(result);
+        
+
+        // ASSIGNMENT --------
+        
+        let cities = ["Delhi", "Mumbai", "Chennai"];
+
+        cities.push("Kolkata"); //1
+        console.log(cities);
+
+        cities.shift() //2
+        console.log(cities);
+
+        cities.unshift("Bangalore", "Hyderabad");
+        console.log(cities); //3
+        
+        cities.pop(); //4
+        console.log(cities);
+
+        cities.splice(2, 0, "Pune");
+        console.log(cities);
+
+        cities.splice(1, 1);
+        console.log(cities);
+
+
+        // DIFFERENT WAYS TO DISPLAY RESULT IN CONSOLE WINDOW
+        let num1=10;
+        let num2=20;
+        let sum2=num1+num2; // already sum variable used in other line of code
+        console.log('sum is :', sum2);
+        console.log('sum is : '+ sum2);
+        console.log(`sum is : ${sum2}`);
+         
+    </script>
+</body>
+</html>

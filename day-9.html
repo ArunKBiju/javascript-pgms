@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+    <script>
+
+        // exercise
+
+
+// const number1=Number(prompt("Enter the number : "));
+//         let isPrime=true;
+
+
+//         if (number1===1) {
+//             console.log("1 is neither prime nor composite");
+//         }
+
+//         else if ( number1>1) {
+//             for (let i=2; i<number1; i++) {
+
+//                 if(number1%i==0) {
+//                     isPrime=false;
+//                     break
+//                 }
+//             }
+//             if (isPrime) {
+//                 console.log(`${number1} is a prime number`); 
+//             }
+//             else {
+//                 console.log(`${number1} is not a prime number`);
+//             }
+//         }
+
+//         else {
+//             console.log("Invalid number");
+            
+//         }
+    
+
+
+        // CLOSURE IN JS - fn that has access to the parent scope even after the parent fn has closed
+        // function outer() {
+        //     let count=0;
+        //     function inner() {
+        //         count++;
+        //         console.log(count);
+        //     }
+        //     return inner;
+        // }
+
+        // const counter=outer();
+
+        // counter();  //1
+        // counter();  //2
+        // counter();  //3
+
+
+
+        // CALLBACK FN - fn that is passed as an argument to another fn and is executed after some operation is completed
+        // function greet(name, callback) {
+        //     console.log("Hello " + name);
+        //     callback();
+        // }
+
+        // function sayBye() {
+        //     console.log("Goodbye!");
+        // }
+
+        // greet("Arun", sayBye);
+
+
+
+        //Anonymous fn - fn without a name. used when reassignment is not needed and is used as a callback fn
+        // let greet = function() {
+        //     console.log("Hello ");
+        // }
+        // greet();
+
+
+
+        // Arrow fn - shorter syntax for writing fn. does not have its own this keyword and is not suitable for methods in objects
+
+        // // traditional method
+        // function greet() {
+        //     console.log("Hello ");
+        // }
+        // greet();
+
+        // // using awwor fn - shorter syntax
+        // const greet = () => {
+        //     console.log("Good Night");
+        // }
+        // greet();
+
+
+
+        // how to multiply using arrow fn - if there is only one statement in the body of the fn, we can omit the curly braces and the return keyword
+        // const multiply = (a,b) => a*b; 
+        // console.log(multiply(3,4));
+        
+
+        // Default parameters - default value for a parameter if no value is passed during the fn call
+        // function greet(name="Guest") {
+        //     console.log("Hello " + name);
+        // }
+        // greet(); // Hello Guest
+
+
+
+
+
+        // Hoisting !important - fn declaration is hoisted to the top of the scope, so we can call the fn before its declaration. hoisting only for var and fn declaration, not for let and const. fn's are hoisted. variables declared with var are hoisted and initialized with undefined, while variables declared with let and const are hoisted but not initialized, so they will throw a ReferenceError if accessed before initialization. fn expressions are not hoisted, so they will throw a ReferenceError if called before their declaration.
+
+
+
+        // let str=prompt("Enter a string : ");
+        // let reversed=str.split("").reverse().join(""); // split - string to array, reverse - reverse the array in place and return the reference to the same array, join - join the array elements into a string and return the string
+        // if (str===reversed) {
+        //     console.log(`${str} is a palindrome`);
+        // }
+        // else {
+        //     console.log(`${str} is not a palindrome`);
+        // }
+
+        // number palindrome
+        let num=Number(prompt("Enter a number : "));
+        let reversed=num.split("").reverse().join("");
+        if (num===reversed) {
+            console.log(`${num} is a palindrome`);
+        }
+        else {
+            console.log(`${num} is not a palindrome`);
+        }
+    </script>
+</body>
+</html>

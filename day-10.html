@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <script>
+
+        // js patterns 
+        // 1. right aligned triangle
+        // let n=5; // number of rows
+        // for (let i=1; i<=n; i++){ // outer loop for rows
+        //     let row=""; // to store the pattern of each row
+        //     for (let j=1; j<=i; j++){ // inner loop for columns
+        //         row += "* "; // adding * to the row string
+        //     }
+        //     console.log(row); 
+        // }
+
+
+
+
+        // let n = 5;
+        // for (let i = n; i >= 1; i--) {
+        //     let row = "";
+        //     for (let j = 1; j <= i; j++) {
+        //         row += "*"
+        //     }
+        //     console.log(row);
+        // }
+
+
+
+
+        // num pyramid
+        // let n=4;
+        // for (let i=1; i<=n; i++) {
+        //     let row= "";
+        //     for (let j=1; j<=i; j++) {
+        //         row+=j;
+        //     }
+        //     console.log(row); 
+        // }
+
+
+        // repeated num pyramid
+        // let n=4;
+        // for (let i=1; i<=n; i++) {
+        //     let row= "";
+        //     for (let j=1; j<=i; j++) {
+        //         row+=i;
+        //     }
+        //     console.log(row); 
+        // }
+
+
+
+        // let n=4;
+        // let a=1;
+        // for (let i=1; i<=n; i++) {
+        //     let row="";
+        //     for (let j=1; j<=i; j++) {
+        //         row+=a+"";
+        //         a++;
+        //     }
+        //     console.log(row);
+        // }
+
+
+
+
+        // let n = 4;
+        // for (let i = 1; i <= n; i++) {
+        //     let row = "";
+
+        //     for (let j = 1; j <= n - i; j++) {
+        //         row += " ";
+        //     }
+        //     for (let k = 1; k <= (2 * i - 1); k++) {
+        //         row += "*"
+        //     }
+
+        //     console.log(row);
+        // }
+
+
+
+        // let n = 5;
+        // for (let i = 1; i <= n; i++) {
+        //     let row = "";
+
+        //     for (let j = 1; j <= n - i; j++) {
+        //         row += " ";
+        //     }
+
+        //     for (let k = 1; k <= (2 * i - 1); k++) {
+        //         row += "*"
+        //     }
+
+        //     console.log(row);
+
+        // }
+        // for (let i = n-1; i >= 1; i--) {
+        //     let row = "";
+
+        //     for (let j = 1; j <= n - i; j++) {
+        //         row += " ";
+        //     }
+
+        //     for (let k = 1; k <= (2 * i - 1); k++) {
+        //         row += "*"
+        //     }
+
+        //     console.log(row);
+
+        // }
+
+
+
+        // left aligned triangle
+        // let n=5;
+        // for (let i=1; i<=n; i++) {  
+        //     let row="";
+        //     for (let j=1; j<=n-i; j++) {
+        //         row+=" ";
+        //     }
+        //     for (let k=1; k<=i; k++) {
+        //         row+="*";
+        //     }
+        //     console.log(row);
+        // }       
+
+        let n=5;
+        for (let i=1; i<=n; i++) {
+            let row=""
+            for (let j=1; j<=i; j++) {
+                row+="*"
+            }
+            console.log(row);
+        }
+
+    </script>
+</body>
+
+</html>

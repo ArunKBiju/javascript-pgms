@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+
+
+
+    <script>
+
+        //     LET 
+
+        let x = 10;
+        console.log(x);
+        // let x=15;    // cannot be redeclared
+        x = 20;  // can be reassigned
+        console.log(x);
+
+
+
+        //      CONST
+
+        const y = 50;
+        console.log(y);
+        // const y=25;   // cannot be redeclared
+        // y=30     // can be reassigned
+        // console.log(y);
+
+        // const m;
+        // console.log(m);  // undefined value, so result will be undefined
+
+
+
+        //      OBJECT
+
+        let student = {
+            name: "Arun",
+            age: 25,
+            year: 2026
+        }
+
+        console.log(student);
+
+        console.log(student.name);
+
+        console.log(student.age);
+
+
+        // NESTED OBJECT (multiple contents in a single object)
+
+        const employee = {
+            name: " Arun",
+            position: "Developer",
+            address: {
+                street: "123 Main St",
+                city: "New York",
+                zip: "10001"
+            }
+        }
+
+        console.log(employee.address.city);
+
+
+        const user = {
+            name: "Eve",
+            age: 25,
+            country: "Canada"
+        };
+
+        // get keys of an object
+        console.log(Object.keys(user));
+
+        // get values of an object
+        console.log(Object.values(user))
+
+        //get entries of an object (keuy-value pairs)  (same as the normal console.log)
+        console.log(Object.entries(user));
+
+
+
+        // ARRAY
+
+        let fruits = ["Apple", "Banana", 10, 10.5, true]
+
+        console.log(fruits);
+        console.log(fruits[0]);
+        console.log(fruits[1]);
+
+        // push, pop, unshift and shift
+
+        const colors = ["red", "green", "blue"];
+
+        colors.push("yellow")
+        console.log(colors);
+
+        colors.pop()
+        console.log(colors);
+
+        colors.unshift("purple")
+        console.log(colors);
+
+        colors.shift()
+        console.log(colors);
+
+        // Splice // to delete using particular index number (0,1,2....)
+
+        const fruits1 = ["Apple", "Banana", "Cherry"];
+        fruits.splice(1, 0, "Orange") // Adds "orange" at index 1 (2nd position (0,1))
+
+        console.log(fruits1);
+
+        const fruits2 = ["Apple", "Banana", "Cherry"]
+        fruits.splice(1,1) // removes 1 element at index 1 (2nd position (0,1,2...))
+
+        console.log(fruits2);
+    </script>
+</body>
+
+</html>

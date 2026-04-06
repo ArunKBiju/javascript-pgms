@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+
+
+    <script>
+
+        // sum of n natural no's
+        // let n=Number(prompt("Enter the numbner : "));
+        // let sum=0;
+        // for(let i=1; i<=n; i++) {
+        //     sum = sum+i
+        // }
+
+        // console.log("sum of first " + n + "natural numbers is : " + sum);
+
+
+        // factorial of a num
+        // let num=Number(prompt("Enter the number : "));
+        // let fact = 1;
+        // for (let i=1; i<=num; i++) {
+        //     fact = fact*i;
+        // }
+
+        // console.log("Factorial of " + num + " is: " + fact);
+
+
+        // FIBONACCI SERIES 
+        // let num=Number(prompt("Enther the number : "))
+        // let n1=0;
+        // let n2=1;
+        // let nextnum;
+
+        // for (let i=1; i<=num; i++) {
+        //     console.log(n1);
+        //     nextnum=n1+n2;
+        //     n1=n2
+        //     n2=nextnum
+        // }
+
+
+        //NO OF VOWELS IN A STRING
+        // let word=prompt("Enter the word").toLowerCase;
+        // let vowelscount=0;
+
+        // for (let char of word) {
+        //     if ("aeiou".includes(char)) {
+        //         vowelscount++;
+        //     }
+        // }
+
+        // console.log("No. of vowels = " + vowelscount);
+
+
+
+        // Armstrong number
+        // let num=parseInt(prompt("Enter a number:"))
+        // let sum=0;
+        // let temp=num;
+        // let digits = num.toString().length 
+
+        // while (temp>0) {
+        //     let digit = temp%10;
+        //     sum+=digit**digits;
+        //     temp=Math.floor(temp/10)
+        // }
+
+        // if (sum===num) {
+        //     console.log("Armstrong Number");            
+        // }
+        // else {
+        //     console.log("Not an armstrong number");
+        // }
+
+
+        // PRIME NUMBER
+        const number=parseInt(prompt("Enter a positive number"))
+        let isPrime=true;
+
+        if (number===1) {
+            console.log("1 is neither prime nor composite number");
+        }
+
+        else if (number>1) {
+            for (let i=2; i<number; i++) {
+                if (number%i==0) {
+                    isPrime=false;
+                    break;
+                }
+            }
+            if (isPrime) {
+                console.log(`${number} is a prime number`);
+            }
+
+            else {
+                console.log(`${number} is not a prime number`);
+            }
+        }
+        else {
+            console.log("The number is not a prime number");
+        }
+    </script>
+</body>
+
+</html>
